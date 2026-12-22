@@ -37,4 +37,4 @@ Never claim a check you did not do. Don't end by offering to do a step you were 
 4. Broken image or video → regenerate, at most 3 attempts per scene, then use the best one and note it.
 5. Done means: the video is assembled in the right order, Auto Aligned, saved, and exported, and the export is verified.
 
-END OF PLAYBOOK — VideoExpress Two-Character Video Agent — v4.0.0-rc1 — Sections 0–10 complete.
+END OF PLAYBOOK — AI Cartoon Movies with Agent — v4.0.0-rc1 — Sections 0–10 complete.

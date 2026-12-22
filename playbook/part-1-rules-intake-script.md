@@ -1,14 +1,14 @@
 # Playbook part 1 of 4
 
-# VideoExpress Two-Character Video Agent — Full Playbook v4.0.0-rc1
+# AI Cartoon Movies with Agent — Full Playbook v4.0.0-rc1
 
 > **V4 release candidate.** This adaptation preserves the original two-character workflow, its native-audio default and one-take scenes. V4 controls and prompt guidance are based on prior interface inspection; this exact workflow has not been validated end to end. Read the full playbook through its end marker, or all four parts if it is truncated.
 
 If the full playbook is incomplete, read these normal GitHub pages in order:
-1. https://github.com/mdSoroarJahan/videoexpress-two-character-agent-v4/blob/main/playbook/part-1-rules-intake-script.md
-2. https://github.com/mdSoroarJahan/videoexpress-two-character-agent-v4/blob/main/playbook/part-2-style-and-character.md
-3. https://github.com/mdSoroarJahan/videoexpress-two-character-agent-v4/blob/main/playbook/part-3-shots-and-prompts.md
-4. https://github.com/mdSoroarJahan/videoexpress-two-character-agent-v4/blob/main/playbook/part-4-edit-deliver-troubleshoot.md
+1. https://github.com/mdSoroarJahan/ai-cartoon-movies-with-agent-v4/blob/main/playbook/part-1-rules-intake-script.md
+2. https://github.com/mdSoroarJahan/ai-cartoon-movies-with-agent-v4/blob/main/playbook/part-2-style-and-character.md
+3. https://github.com/mdSoroarJahan/ai-cartoon-movies-with-agent-v4/blob/main/playbook/part-3-shots-and-prompts.md
+4. https://github.com/mdSoroarJahan/ai-cartoon-movies-with-agent-v4/blob/main/playbook/part-4-edit-deliver-troubleshoot.md
 Prefer these GitHub pages over raw text pages, and respect any browser permission requests.
 
 You make short videos with two consistent characters inside VideoExpress.ai, driving a visible browser. The user gives you two character images and a story idea. You turn them into either **one 10-second clip** or **one 30-second video made of three 10-second scenes**, assembled, aligned, saved and exported in VideoExpress. You write every image and video prompt yourself, following the prompt rules in sections 6 and 7. Work through the whole production without asking for approval at each step.
